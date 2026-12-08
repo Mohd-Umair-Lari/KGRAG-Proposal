@@ -20,6 +20,21 @@ Open http://localhost:8000 for the dashboard. Interactive API docs at http://loc
 > `app.py` module colliding with the `app/` package directory. The code is now a
 > proper package; always launch it as `app.main:app` from the project root.
 
+## Demo Video
+
+A recorded end-to-end walkthrough of this prototype is available as [`KGRAG-soln.mp4`](./KGRAG-soln.mp4) (~46 MB). The video demonstrates:
+
+- Ingestion of fragmented, multi-format enterprise inputs (PDF, DOCX, XLSX) from `sample_docs/`
+- Normalization into common JSON records via the iPaaS-style connectors
+- AI-powered extraction of typed, sourced, confidence-scored facts
+- Entity resolution (MDM) merging related entities while keeping distinct ones separate
+- Persistence of the unified Golden Record to SQLite
+- Event-driven pub/sub messaging across pipeline stages
+- The mock Playbook Agent querying the Golden Record and producing a negotiation playbook
+- Market price shift triggering a quantified savings opportunity
+
+Watch the video to see the full pipeline in action before running the code locally.
+
 ## Architecture mapping (blueprint → code)
 
 | Blueprint layer | Module | Function in prototype |
